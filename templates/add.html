@@ -1,0 +1,31 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Translation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>TranslationTracker</h2>
+        <div>
+            <a href="index.html">Dashboard</a>
+            <a href="add.html">Add Translation</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Add Translation</h1>
+
+        <form id="translationForm">
+            <input type="text" id="sourceLang" placeholder="Source Language" required>
+            <input type="text" id="targetLang" placeholder="Target Language" required>
+            <input type="number" id="wordCount" placeholder="Word Count" required>
+            <button type="submit">Save</button>
+        </form>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
